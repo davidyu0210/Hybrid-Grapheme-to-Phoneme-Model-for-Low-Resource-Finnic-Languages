@@ -8,6 +8,8 @@ Code used for neural network training
 
 Scraper originally used to obtain data for the paper
 
+
+
 Data & License Attribution
 
 The data released in this repository was originally scraped from Wiktionary's category pages for Livonian, Ingrian, and Karelian terms with IPA pronunciation (accessed August 2026). Can be accessed here:
@@ -22,6 +24,8 @@ Paired text-IPA transcription data was compiled from the terms in these pages in
 
 As such, the contents of this repository are licensed under the Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0).
 Content is credited to the respective Wiktionary contributors, whose revision histories can be found on the individual page for each term on Wiktionary.
+
+
 
 Citation
 
