@@ -1,8 +1,5 @@
 The content of this repo contains the relevant programs and files used in the paper "Hybrid Grapheme-to-Phoneme Model for Low-Resource Finnic Languages", including:
-normalized datasets
-code used in the paper's experiments
-code used for neural network training
-scraper originally used to obtain data for the paper
+normalized datasets, code used in the paper's experiments, code used for neural network training, and the scraper originally used to obtain data for the paper.
 
 The data for this paper, which is released in this repo, was originally scraped from Wiktionary's category pages for Livonian, Ingrian and Karelian terms with IPA pronunciation, accessed in August 2026. Links can be found below:
 https://en.wiktionary.org/w/index.php?title=Category:Ingrian_terms_with_IPA_pronunciation
